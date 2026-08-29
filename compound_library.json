@@ -1,0 +1,858 @@
+[
+ {
+  "f": "Al2O3",
+  "atoms": {
+   "Al": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "As2O3",
+  "atoms": {
+   "As": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "B2O3",
+  "atoms": {
+   "B": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "BaO",
+  "atoms": {
+   "Ba": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Bi2O3",
+  "atoms": {
+   "Bi": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "CaO",
+  "atoms": {
+   "Ca": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Cs2O",
+  "atoms": {
+   "Cs": 2,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Ga2O3",
+  "atoms": {
+   "Ga": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "GeO2",
+  "atoms": {
+   "Ge": 1,
+   "O": 2
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "K2O",
+  "atoms": {
+   "K": 2,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Li2O",
+  "atoms": {
+   "Li": 2,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "MgO",
+  "atoms": {
+   "Mg": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Na2O",
+  "atoms": {
+   "Na": 2,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Nb2O5",
+  "atoms": {
+   "Nb": 2,
+   "O": 5
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "P2O5",
+  "atoms": {
+   "P": 2,
+   "O": 5
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "PbO",
+  "atoms": {
+   "Pb": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Rb2O",
+  "atoms": {
+   "Rb": 2,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Sb2O3",
+  "atoms": {
+   "Sb": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "SiO2",
+  "atoms": {
+   "Si": 1,
+   "O": 2
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "SnO2",
+  "atoms": {
+   "Sn": 1,
+   "O": 2
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "SrO",
+  "atoms": {
+   "Sr": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "Ta2O5",
+  "atoms": {
+   "Ta": 2,
+   "O": 5
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "TeO2",
+  "atoms": {
+   "Te": 1,
+   "O": 2
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "TiO2",
+  "atoms": {
+   "Ti": 1,
+   "O": 2
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "WO3",
+  "atoms": {
+   "W": 1,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "ZnO",
+  "atoms": {
+   "Zn": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "ZrO2",
+  "atoms": {
+   "Zr": 1,
+   "O": 2
+  },
+  "cat": "oxide",
+  "n": 9999
+ },
+ {
+  "f": "SnO",
+  "atoms": {
+   "Sn": 1,
+   "O": 1
+  },
+  "cat": "oxide",
+  "n": 21
+ },
+ {
+  "f": "NaPO3",
+  "atoms": {
+   "Na": 1,
+   "P": 1,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 15
+ },
+ {
+  "f": "AlPO4",
+  "atoms": {
+   "Al": 1,
+   "P": 1,
+   "O": 4
+  },
+  "cat": "oxide",
+  "n": 4
+ },
+ {
+  "f": "PON",
+  "atoms": {
+   "P": 1,
+   "O": 1,
+   "N": 1
+  },
+  "cat": "oxide",
+  "n": 4
+ },
+ {
+  "f": "Ti2O3",
+  "atoms": {
+   "Ti": 2,
+   "O": 3
+  },
+  "cat": "oxide",
+  "n": 4
+ },
+ {
+  "f": "Pb3O4",
+  "atoms": {
+   "Pb": 3,
+   "O": 4
+  },
+  "cat": "oxide",
+  "n": 3
+ },
+ {
+  "f": "AlF3",
+  "atoms": {
+   "Al": 1,
+   "F": 3
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "BaF2",
+  "atoms": {
+   "Ba": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "CaF2",
+  "atoms": {
+   "Ca": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "KF",
+  "atoms": {
+   "K": 1,
+   "F": 1
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "LiF",
+  "atoms": {
+   "Li": 1,
+   "F": 1
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "MgF2",
+  "atoms": {
+   "Mg": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "NaF",
+  "atoms": {
+   "Na": 1,
+   "F": 1
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "PbF2",
+  "atoms": {
+   "Pb": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "SrF2",
+  "atoms": {
+   "Sr": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "ZnF2",
+  "atoms": {
+   "Zn": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "ZrF4",
+  "atoms": {
+   "Zr": 1,
+   "F": 4
+  },
+  "cat": "fluoride",
+  "n": 9999
+ },
+ {
+  "f": "GaF3",
+  "atoms": {
+   "Ga": 1,
+   "F": 3
+  },
+  "cat": "fluoride",
+  "n": 11
+ },
+ {
+  "f": "SnF2",
+  "atoms": {
+   "Sn": 1,
+   "F": 2
+  },
+  "cat": "fluoride",
+  "n": 3
+ },
+ {
+  "f": "CsI",
+  "atoms": {
+   "Cs": 1,
+   "I": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "KBr",
+  "atoms": {
+   "K": 1,
+   "Br": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "KCl",
+  "atoms": {
+   "K": 1,
+   "Cl": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "KI",
+  "atoms": {
+   "K": 1,
+   "I": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "LiBr",
+  "atoms": {
+   "Li": 1,
+   "Br": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "LiCl",
+  "atoms": {
+   "Li": 1,
+   "Cl": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "LiI",
+  "atoms": {
+   "Li": 1,
+   "I": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "NaBr",
+  "atoms": {
+   "Na": 1,
+   "Br": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "NaCl",
+  "atoms": {
+   "Na": 1,
+   "Cl": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "NaI",
+  "atoms": {
+   "Na": 1,
+   "I": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "PbCl2",
+  "atoms": {
+   "Pb": 1,
+   "Cl": 2
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "RbI",
+  "atoms": {
+   "Rb": 1,
+   "I": 1
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "ZnCl2",
+  "atoms": {
+   "Zn": 1,
+   "Cl": 2
+  },
+  "cat": "halide",
+  "n": 9999
+ },
+ {
+  "f": "AlCl3",
+  "atoms": {
+   "Al": 1,
+   "Cl": 3
+  },
+  "cat": "halide",
+  "n": 5
+ },
+ {
+  "f": "Al2S3",
+  "atoms": {
+   "Al": 2,
+   "S": 3
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "As2S3",
+  "atoms": {
+   "As": 2,
+   "S": 3
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "As2Se3",
+  "atoms": {
+   "As": 2,
+   "Se": 3
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "B2S3",
+  "atoms": {
+   "B": 2,
+   "S": 3
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Ga2S3",
+  "atoms": {
+   "Ga": 2,
+   "S": 3
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "GeS2",
+  "atoms": {
+   "Ge": 1,
+   "S": 2
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "GeSe2",
+  "atoms": {
+   "Ge": 1,
+   "Se": 2
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "K2S",
+  "atoms": {
+   "K": 2,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Li2S",
+  "atoms": {
+   "Li": 2,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Li2SO4",
+  "atoms": {
+   "Li": 2,
+   "S": 1,
+   "O": 4
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Li2Se",
+  "atoms": {
+   "Li": 2,
+   "Se": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Na2S",
+  "atoms": {
+   "Na": 2,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Na2SO4",
+  "atoms": {
+   "Na": 2,
+   "S": 1,
+   "O": 4
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Na2Se",
+  "atoms": {
+   "Na": 2,
+   "Se": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "P2S5",
+  "atoms": {
+   "P": 2,
+   "S": 5
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "PbS",
+  "atoms": {
+   "Pb": 1,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "Sb2S3",
+  "atoms": {
+   "Sb": 2,
+   "S": 3
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "SiS2",
+  "atoms": {
+   "Si": 1,
+   "S": 2
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "ZnS",
+  "atoms": {
+   "Zn": 1,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 9999
+ },
+ {
+  "f": "SiSe2",
+  "atoms": {
+   "Si": 1,
+   "Se": 2
+  },
+  "cat": "chalcogenide",
+  "n": 14
+ },
+ {
+  "f": "GeS",
+  "atoms": {
+   "Ge": 1,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 13
+ },
+ {
+  "f": "MgSO4",
+  "atoms": {
+   "Mg": 1,
+   "S": 1,
+   "O": 4
+  },
+  "cat": "chalcogenide",
+  "n": 13
+ },
+ {
+  "f": "SbSI",
+  "atoms": {
+   "Sb": 1,
+   "S": 1,
+   "I": 1
+  },
+  "cat": "chalcogenide",
+  "n": 11
+ },
+ {
+  "f": "SnS2",
+  "atoms": {
+   "Sn": 1,
+   "S": 2
+  },
+  "cat": "chalcogenide",
+  "n": 11
+ },
+ {
+  "f": "SrSO4",
+  "atoms": {
+   "Sr": 1,
+   "S": 1,
+   "O": 4
+  },
+  "cat": "chalcogenide",
+  "n": 11
+ },
+ {
+  "f": "P2Se5",
+  "atoms": {
+   "P": 2,
+   "Se": 5
+  },
+  "cat": "chalcogenide",
+  "n": 10
+ },
+ {
+  "f": "Rb2S",
+  "atoms": {
+   "Rb": 2,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 6
+ },
+ {
+  "f": "AsSI",
+  "atoms": {
+   "As": 1,
+   "S": 1,
+   "I": 1
+  },
+  "cat": "chalcogenide",
+  "n": 5
+ },
+ {
+  "f": "SnS",
+  "atoms": {
+   "Sn": 1,
+   "S": 1
+  },
+  "cat": "chalcogenide",
+  "n": 4
+ },
+ {
+  "f": "Li2SO3",
+  "atoms": {
+   "Li": 2,
+   "S": 1,
+   "O": 3
+  },
+  "cat": "chalcogenide",
+  "n": 3
+ },
+ {
+  "f": "TaS2",
+  "atoms": {
+   "Ta": 1,
+   "S": 2
+  },
+  "cat": "chalcogenide",
+  "n": 3
+ },
+ {
+  "f": "Si3N4",
+  "atoms": {
+   "Si": 3,
+   "N": 4
+  },
+  "cat": "nitride",
+  "n": 9999
+ },
+ {
+  "f": "AlN",
+  "atoms": {
+   "Al": 1,
+   "N": 1
+  },
+  "cat": "nitride",
+  "n": 8
+ },
+ {
+  "f": "Li3N",
+  "atoms": {
+   "Li": 3,
+   "N": 1
+  },
+  "cat": "nitride",
+  "n": 3
+ }
+]

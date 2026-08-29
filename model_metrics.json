@@ -1,0 +1,20 @@
+{
+ "Na": {
+  "r2_group": 0.863,
+  "r2_row": 0.89,
+  "rmse": 1.1,
+  "n_glass": 5873,
+  "n_meas": 11063,
+  "n_halide": 712,
+  "n_sulfide": 462
+ },
+ "Li": {
+  "r2_group": 0.842,
+  "r2_row": 0.882,
+  "rmse": 1.17,
+  "n_glass": 4267,
+  "n_meas": 9242,
+  "n_halide": 999,
+  "n_sulfide": 650
+ }
+}
